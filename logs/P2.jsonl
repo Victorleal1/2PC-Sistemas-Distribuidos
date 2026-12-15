@@ -1,5 +1,0 @@
-{"timestamp": "2026-12-12T16:47:38", "participant": "P2", "event": "LISTENING", "host": "127.0.0.1", "port": 5002, "vote": "YES"}
-{"timestamp": "2026-12-12T16:47:42", "participant": "P2", "event": "RECEIVED", "txid": "tx-001", "message_type": "PREPARE"}
-{"timestamp": "2026-12-12T16:47:42", "participant": "P2", "event": "VOTE", "txid": "tx-001", "vote": "YES", "state": "PREPARED"}
-{"timestamp": "2026-12-12T16:47:42", "participant": "P2", "event": "RECEIVED", "txid": "tx-001", "message_type": "COMMIT"}
-{"timestamp": "2026-12-12T16:47:42", "participant": "P2", "event": "DECISION", "txid": "tx-001", "decision": "COMMIT", "state": "COMMITTED"}

@@ -1,6 +1,0 @@
-{"timestamp": "2026-12-12T16:47:42", "txid": "tx-001", "event": "START", "participants": ["P1", "P2"]}
-{"timestamp": "2026-12-12T16:47:42", "txid": "tx-001", "event": "VOTE_RECEIVED", "participant": "P1", "vote": "YES"}
-{"timestamp": "2026-12-12T16:47:42", "txid": "tx-001", "event": "VOTE_RECEIVED", "participant": "P2", "vote": "YES"}
-{"timestamp": "2026-12-12T16:47:42", "txid": "tx-001", "event": "DECISION", "decision": "COMMIT"}
-{"timestamp": "2026-12-12T16:47:42", "txid": "tx-001", "event": "DECISION_DELIVERY", "participant": "P1", "decision": "COMMIT", "acknowledgement": "ACK"}
-{"timestamp": "2026-12-12T16:47:42", "txid": "tx-001", "event": "DECISION_DELIVERY", "participant": "P2", "decision": "COMMIT", "acknowledgement": "ACK"}
